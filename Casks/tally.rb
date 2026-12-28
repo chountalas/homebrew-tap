@@ -1,6 +1,6 @@
 cask "tally" do
-  version "0.1.5"
-  sha256 "987f31fd1022f01001bac93ba43fb3cde0398299dc51e8e008bd93db25e6c0c3"
+  version "0.2.0"
+  sha256 "3a42fb4d2567def95229dd423e99d341824a5feaf5ea0e00f9c53b95f1eafec4"
 
   url "https://github.com/chountalas/tally/releases/download/v#{version}/Tally-#{version}-arm64.dmg"
   name "Tally"
